@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Configuración local (copia de .env.example)
+backend/.env
+
+# Modelos de MediaPipe: se descargan con  python scripts/download_models.py
+backend/models/*
+!backend/models/.gitkeep

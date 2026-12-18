@@ -1,0 +1,10 @@
+# Generación con GPU (Qwen-Image-Edit-2511).
+# ANTES instala PyTorch con CUDA desde https://pytorch.org/get-started/locally/ , por ejemplo:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+diffusers>=0.43.0
+transformers>=4.51.3
+accelerate>=1.2
+bitsandbytes>=0.45
+peft>=0.14
+safetensors>=0.4
+huggingface_hub>=0.30
